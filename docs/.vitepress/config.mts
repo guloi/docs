@@ -5,7 +5,6 @@ export default defineConfig({
   description: "LyricPatch 使用说明、JSON 格式与配置项参考",
   themeConfig: {
     nav: [
-      { text: '主页', link: '/' },
       { text: '使用说明', link: '/lyricpatch' },
       { text: 'JSON 格式', link: '/json' },
       { text: '配置项', link: '/config' },
