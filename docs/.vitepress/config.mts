@@ -1,0 +1,30 @@
+import { defineConfig } from 'vitepress'
+
+export default defineConfig({
+  title: "LyricPatch 文档",
+  description: "LyricPatch 使用说明、JSON 格式与配置项参考",
+  themeConfig: {
+    nav: [
+      { text: '主页', link: '/' },
+      { text: '使用说明', link: '/lyricpatch' },
+      { text: 'JSON 格式', link: '/json' },
+      { text: '配置项', link: '/config' },
+      { text: '主站', link: 'https://kusilk.de5.net/' }
+    ],
+
+    sidebar: [
+      {
+        text: '文档',
+        items: [
+          { text: '使用说明', link: '/lyricpatch' },
+          { text: 'JSON 格式', link: '/json' },
+          { text: '配置项参考', link: '/config' }
+        ]
+      }
+    ],
+
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/guloi/xposed-lyricPatch' }
+    ]
+  }
+})
