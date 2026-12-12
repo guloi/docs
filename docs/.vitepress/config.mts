@@ -1,9 +1,13 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  head: [
+    ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }]
+  ],
   title: "LyricPatch 文档",
   description: "LyricPatch 使用说明、JSON 格式与配置项参考",
   themeConfig: {
+    logo: '/logo.svg',
     nav: [
       { text: '使用说明', link: '/lyricpatch' },
       { text: 'JSON 格式', link: '/json' },
