@@ -39,7 +39,7 @@
 | `ms` | number | 80 ~ 1200 | 时长（毫秒） |
 | `easing` | string | `bounce` / `overshoot` / `decel` / `linear` | 缓动 |
 
-:::info
+::: info
 示例不能直接导入 如需要导入自行去掉开头的`"custom_anims":`
 :::
 
