@@ -12,7 +12,7 @@ export default defineConfig({
       { text: '使用说明', link: '/lyricpatch' },
       { text: 'JSON 格式', link: '/json' },
       { text: '配置项', link: '/config' },
-      { text: '主站', link: 'https://kusilk.de5.net/' }
+      { text: '主站', link: 'https://kusilk.de5.net/', target: '_self' }
     ],
 
     sidebar: [
